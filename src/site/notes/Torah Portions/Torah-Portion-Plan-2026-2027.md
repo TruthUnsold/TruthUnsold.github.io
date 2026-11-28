@@ -59,28 +59,28 @@ Full readings: Torah Genesis 25:19–28:9 | Haftarah Malachi 1:1–2:7 | Gospel 
 Full readings: Torah Genesis 28:10–32:2 | Haftarah Hosea 12:12–14:9 | Gospel Luke 4:1–15
 
 - [x] **Day 1 · Sun Nov 15** — Torah: Genesis 28:10–22 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-28#v10\|Gen-28#v10]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+28:10-22&version=WEB;NET;OJB)
-- [ ] **Day 2 · Mon Nov 16** — Torah: Genesis 29:1–17 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-29#v1\|Gen-29#v1]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+29:1-17&version=WEB;NET;OJB)
-- [ ] **Day 3 · Tue Nov 17** — Torah: Genesis 29:18–30:13 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-29#v18\|Gen-29#v18]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+29:18-30:13&version=WEB;NET;OJB)
-- [ ] **Day 4 · Wed Nov 18** — Torah: Genesis 30:14–27 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-30#v14\|Gen-30#v14]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+30:14-27&version=WEB;NET;OJB)
-- [ ] **Day 5 · Thu Nov 19** — Torah: Genesis 30:28–31:16 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-30#v28\|Gen-30#v28]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+30:28-31:16&version=WEB;NET;OJB)
-- [ ] **Day 6 · Fri Nov 20** — Torah: Genesis 31:17–42 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-31#v17\|Gen-31#v17]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+31:17-42&version=WEB;NET;OJB)
-- [ ] **Day 6 · Fri Nov 20** — Haftarah: Hosea 12:12–14:9 — [[_The Scrolls/2. Neviim (Prophets)/28 - Hosea/Hos-12#v12\|Hos-12#v12]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Hosea+12:12-14:9&version=WEB;NET;OJB)
-- [ ] **Day 7 · Sat Nov 21** — Torah: Genesis 31:43–32:2 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-31#v43\|Gen-31#v43]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+31:43-32:2&version=WEB;NET;OJB)
-- [ ] **Day 7 · Sat Nov 21** — Gospel: Luke 4:1–15 — [[_The Scrolls/4. The Gospels and The Apostles/42 - Luke/Luke-04#v1\|Luke-04#v1]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Luke+4:1-15&version=WEB;NET;OJB)
+- [x] **Day 2 · Mon Nov 16** — Torah: Genesis 29:1–17 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-29#v1\|Gen-29#v1]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+29:1-17&version=WEB;NET;OJB)
+- [x] **Day 3 · Tue Nov 17** — Torah: Genesis 29:18–30:13 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-29#v18\|Gen-29#v18]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+29:18-30:13&version=WEB;NET;OJB)
+- [x] **Day 4 · Wed Nov 18** — Torah: Genesis 30:14–27 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-30#v14\|Gen-30#v14]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+30:14-27&version=WEB;NET;OJB)
+- [x] **Day 5 · Thu Nov 19** — Torah: Genesis 30:28–31:16 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-30#v28\|Gen-30#v28]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+30:28-31:16&version=WEB;NET;OJB)
+- [x] **Day 6 · Fri Nov 20** — Torah: Genesis 31:17–42 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-31#v17\|Gen-31#v17]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+31:17-42&version=WEB;NET;OJB)
+- [x] **Day 6 · Fri Nov 20** — Haftarah: Hosea 12:12–14:9 — [[_The Scrolls/2. Neviim (Prophets)/28 - Hosea/Hos-12#v12\|Hos-12#v12]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Hosea+12:12-14:9&version=WEB;NET;OJB)
+- [x] **Day 7 · Sat Nov 21** — Torah: Genesis 31:43–32:2 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-31#v43\|Gen-31#v43]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+31:43-32:2&version=WEB;NET;OJB)
+- [x] **Day 7 · Sat Nov 21** — Gospel: Luke 4:1–15 — [[_The Scrolls/4. The Gospels and The Apostles/42 - Luke/Luke-04#v1\|Luke-04#v1]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Luke+4:1-15&version=WEB;NET;OJB)
 
 ## Week 5 — Vayishlach (וישלח)
 *Shabbat: Nov 28*
 Full readings: Torah Genesis 32:3–36:43 | Haftarah Hosea 11:7–12:11 | Gospel Luke 4:16–30
 
-- [ ] **Day 1 · Sun Nov 22** — Torah: Genesis 32:3–12 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-32#v3\|Gen-32#v3]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+32:3-12&version=WEB;NET;OJB)
-- [ ] **Day 2 · Mon Nov 23** — Torah: Genesis 32:13–29 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-32#v13\|Gen-32#v13]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+32:13-29&version=WEB;NET;OJB)
-- [ ] **Day 3 · Tue Nov 24** — Torah: Genesis 32:30–33:5 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-32#v30\|Gen-32#v30]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+32:30-33:5&version=WEB;NET;OJB)
-- [ ] **Day 4 · Wed Nov 25** — Torah: Genesis 33:6–20 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-33#v6\|Gen-33#v6]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+33:6-20&version=WEB;NET;OJB)
-- [ ] **Day 5 · Thu Nov 26** — Torah: Genesis 34:1–35:11 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-34#v1\|Gen-34#v1]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+34:1-35:11&version=WEB;NET;OJB)
-- [ ] **Day 6 · Fri Nov 27** — Torah: Genesis 35:12–36:19 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-35#v12\|Gen-35#v12]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+35:12-36:19&version=WEB;NET;OJB)
-- [ ] **Day 6 · Fri Nov 27** — Haftarah: Hosea 11:7–12:11 — [[_The Scrolls/2. Neviim (Prophets)/28 - Hosea/Hos-11#v7\|Hos-11#v7]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Hosea+11:7-12:11&version=WEB;NET;OJB)
-- [ ] **Day 7 · Sat Nov 28** — Torah: Genesis 36:20–43 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-36#v20\|Gen-36#v20]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+36:20-43&version=WEB;NET;OJB)
-- [ ] **Day 7 · Sat Nov 28** — Gospel: Luke 4:16–30 — [[_The Scrolls/4. The Gospels and The Apostles/42 - Luke/Luke-04#v16\|Luke-04#v16]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Luke+4:16-30&version=WEB;NET;OJB)
+- [x] **Day 1 · Sun Nov 22** — Torah: Genesis 32:3–12 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-32#v3\|Gen-32#v3]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+32:3-12&version=WEB;NET;OJB)
+- [x] **Day 2 · Mon Nov 23** — Torah: Genesis 32:13–29 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-32#v13\|Gen-32#v13]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+32:13-29&version=WEB;NET;OJB)
+- [x] **Day 3 · Tue Nov 24** — Torah: Genesis 32:30–33:5 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-32#v30\|Gen-32#v30]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+32:30-33:5&version=WEB;NET;OJB)
+- [x] **Day 4 · Wed Nov 25** — Torah: Genesis 33:6–20 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-33#v6\|Gen-33#v6]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+33:6-20&version=WEB;NET;OJB)
+- [x] **Day 5 · Thu Nov 26** — Torah: Genesis 34:1–35:11 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-34#v1\|Gen-34#v1]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+34:1-35:11&version=WEB;NET;OJB)
+- [x] **Day 6 · Fri Nov 27** — Torah: Genesis 35:12–36:19 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-35#v12\|Gen-35#v12]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+35:12-36:19&version=WEB;NET;OJB)
+- [x] **Day 6 · Fri Nov 27** — Haftarah: Hosea 11:7–12:11 — [[_The Scrolls/2. Neviim (Prophets)/28 - Hosea/Hos-11#v7\|Hos-11#v7]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Hosea+11:7-12:11&version=WEB;NET;OJB)
+- [x] **Day 7 · Sat Nov 28** — Torah: Genesis 36:20–43 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-36#v20\|Gen-36#v20]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+36:20-43&version=WEB;NET;OJB)
+- [x] **Day 7 · Sat Nov 28** — Gospel: Luke 4:16–30 — [[_The Scrolls/4. The Gospels and The Apostles/42 - Luke/Luke-04#v16\|Luke-04#v16]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Luke+4:16-30&version=WEB;NET;OJB)
 
 ## Week 6 — Vayeshev (וישב)
 *Shabbat: Dec 5* · *Shabbat Chanukah*

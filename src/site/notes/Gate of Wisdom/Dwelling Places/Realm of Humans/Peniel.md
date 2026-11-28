@@ -22,8 +22,8 @@
 - 1 Kings 12:25
 
 
-| file.inlinks                                                                                                                                                                                                                     |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| <ul><li>[[Gate of Discernment/01 Gen-33 Yada.md\\|01 Gen-33 Yada]]</li><li>[[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-33.md\\|Gen-33]]</li><li>[[Gate of Discernment/01 Gen-32 Yada.md\\|01 Gen-32 Yada]]</li></ul> |
+| file.inlinks                                                                                                                                                                                                                                                                                                      |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <ul><li>[[Gate of Discernment/01 Gen-33 Yada.md\\|01 Gen-33 Yada]]</li><li>[[Gate of Discernment/01 Gen-32 Yada.md\\|01 Gen-32 Yada]]</li><li>[[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-33.md\\|Gen-33]]</li><li>[[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-32.md\\|Gen-32]]</li></ul> |
 
 { .block-language-dataview}

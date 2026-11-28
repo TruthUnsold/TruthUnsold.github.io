@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/gate-of-wisdom/beings/messenger/","tags":["#GateWisdom","M","Being"],"dg-note-properties":{"tags":["#GateWisdom","M","Being"]}}
+{"dg-publish":true,"permalink":"/gate-of-wisdom/beings/messenger/","tags":["#GateWisdom","M","Being"],"dg-note-properties":{"tags":["#GateWisdom","M","Being"],"aliases":["messengers","Messengers","messenger"]}}
 ---
 
 # Define
