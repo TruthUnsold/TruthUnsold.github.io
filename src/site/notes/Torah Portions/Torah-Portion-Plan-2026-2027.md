@@ -83,7 +83,7 @@ Full readings: Torah Genesis 32:3–36:43 | Haftarah Hosea 11:7–12:11 | Gospel
 - [x] **Day 7 · Sat Nov 28** — Gospel: Luke 4:16–30 — [[_The Scrolls/4. The Gospels and The Apostles/42 - Luke/Luke-04#v16\|Luke-04#v16]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Luke+4:16-30&version=WEB;NET;OJB)
 
 ## Week 6 — Vayeshev (וישב)
-*Shabbat: Dec 5* · *Shabbat Chanukah*
+*Shabbat:: Dec 5* · *Shabbat Chanukah*
 Full readings: Torah Genesis 37:1–40:23 | Haftarah Zechariah 2:10–4:7 | Gospel John 10:22–42
 
 - [x] **Day 1 · Sun Nov 29** — Torah: Genesis 37:1–11 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-37#v1\|Gen-37#v1]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+37:1-11&version=WEB;NET;OJB)
