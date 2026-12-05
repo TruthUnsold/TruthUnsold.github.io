@@ -86,15 +86,15 @@ Full readings: Torah Genesis 32:3–36:43 | Haftarah Hosea 11:7–12:11 | Gospel
 *Shabbat: Dec 5* · *Shabbat Chanukah*
 Full readings: Torah Genesis 37:1–40:23 | Haftarah Zechariah 2:10–4:7 | Gospel John 10:22–42
 
-- [ ] **Day 1 · Sun Nov 29** — Torah: Genesis 37:1–11 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-37#v1\|Gen-37#v1]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+37:1-11&version=WEB;NET;OJB)
-- [ ] **Day 2 · Mon Nov 30** — Torah: Genesis 37:12–22 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-37#v12\|Gen-37#v12]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+37:12-22&version=WEB;NET;OJB)
-- [ ] **Day 3 · Tue Dec 1** — Torah: Genesis 37:23–36 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-37#v23\|Gen-37#v23]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+37:23-36&version=WEB;NET;OJB)
-- [ ] **Day 4 · Wed Dec 2** — Torah: Genesis 38:1–30 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-38#v1\|Gen-38#v1]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+38:1-30&version=WEB;NET;OJB)
-- [ ] **Day 5 · Thu Dec 3** — Torah: Genesis 39:1–6 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-39#v1\|Gen-39#v1]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+39:1-6&version=WEB;NET;OJB)
-- [ ] **Day 6 · Fri Dec 4** — Torah: Genesis 39:7–23 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-39#v7\|Gen-39#v7]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+39:7-23&version=WEB;NET;OJB)
-- [ ] **Day 6 · Fri Dec 4** — Haftarah: Zechariah 2:10–4:7 — [[_The Scrolls/2. Neviim (Prophets)/38 - Zechariah/Zech-02#v10\|Zech-02#v10]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Zechariah+2:10-4:7&version=WEB;NET;OJB)
-- [ ] **Day 7 · Sat Dec 5** — Torah: Genesis 40:1–23 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-40#v1\|Gen-40#v1]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+40:1-23&version=WEB;NET;OJB)
-- [ ] **Day 7 · Sat Dec 5** — Gospel: John 10:22–42 — [[_The Scrolls/4. The Gospels and The Apostles/43 - John/John-10#v22\|John-10#v22]] | [BibleGateway](https://www.biblegateway.com/passage/?search=John+10:22-42&version=WEB;NET;OJB)
+- [x] **Day 1 · Sun Nov 29** — Torah: Genesis 37:1–11 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-37#v1\|Gen-37#v1]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+37:1-11&version=WEB;NET;OJB)
+- [x] **Day 2 · Mon Nov 30** — Torah: Genesis 37:12–22 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-37#v12\|Gen-37#v12]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+37:12-22&version=WEB;NET;OJB)
+- [x] **Day 3 · Tue Dec 1** — Torah: Genesis 37:23–36 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-37#v23\|Gen-37#v23]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+37:23-36&version=WEB;NET;OJB)
+- [x] **Day 4 · Wed Dec 2** — Torah: Genesis 38:1–30 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-38#v1\|Gen-38#v1]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+38:1-30&version=WEB;NET;OJB)
+- [x] **Day 5 · Thu Dec 3** — Torah: Genesis 39:1–6 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-39#v1\|Gen-39#v1]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+39:1-6&version=WEB;NET;OJB)
+- [x] **Day 6 · Fri Dec 4** — Torah: Genesis 39:7–23 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-39#v7\|Gen-39#v7]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+39:7-23&version=WEB;NET;OJB)
+- [x] **Day 6 · Fri Dec 4** — Haftarah: Zechariah 2:10–4:7 — [[_The Scrolls/2. Neviim (Prophets)/38 - Zechariah/Zech-02#v10\|Zech-02#v10]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Zechariah+2:10-4:7&version=WEB;NET;OJB)
+- [x] **Day 7 · Sat Dec 5** — Torah: Genesis 40:1–23 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-40#v1\|Gen-40#v1]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+40:1-23&version=WEB;NET;OJB)
+- [x] **Day 7 · Sat Dec 5** — Gospel: John 10:22–42 — [[_The Scrolls/4. The Gospels and The Apostles/43 - John/John-10#v22\|John-10#v22]] | [BibleGateway](https://www.biblegateway.com/passage/?search=John+10:22-42&version=WEB;NET;OJB)
 
 ## Week 7 — Miketz (מקץ)
 *Shabbat: Dec 12* · *Shabbat Chanukah*
