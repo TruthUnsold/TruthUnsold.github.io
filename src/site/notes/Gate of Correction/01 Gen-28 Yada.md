@@ -47,7 +47,8 @@
 				- of the daughters 
 					- of <mark style="background: #4DA6EDA6;">Canaan</mark>. 
 ###### v2
-- 
+- > 
+	- >
 		- Arise, 
 			- go to <mark style="background: #4DA6EDA6;">Paddan Aram</mark>, 
 			- to the <mark style="background: #4DA6EDA6;">house of Bethuel</mark> 
