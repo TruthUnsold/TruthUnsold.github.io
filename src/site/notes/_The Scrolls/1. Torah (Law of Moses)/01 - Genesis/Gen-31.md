@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/the-scrolls/1-torah-law-of-moses/01-genesis/gen-31/","tags":["TheScrolls","TorahLawofMoses","#01Gen"],"dg-note-properties":{"tags":["TheScrolls","TorahLawofMoses","#01Gen"],"Created":"12/26/26"}}
+{"dg-publish":true,"permalink":"/the-scrolls/1-torah-law-of-moses/01-genesis/gen-31/","tags":["TheScrolls","TorahLawofMoses","#01Gen","#01Gen/Genesis31"],"dg-note-properties":{"tags":["TheScrolls","TorahLawofMoses","#01Gen","#01Gen/Genesis31"],"Published":"12/26/26"}}
 ---
 
 
