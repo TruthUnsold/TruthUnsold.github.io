@@ -98,7 +98,7 @@
 |                                                        |        |
 
 >[!Note]+ My Thoughts and Observations
-> with the thoughts here
+> - with the thoughts here
 
 **Bible References (usually WEB version)**
 

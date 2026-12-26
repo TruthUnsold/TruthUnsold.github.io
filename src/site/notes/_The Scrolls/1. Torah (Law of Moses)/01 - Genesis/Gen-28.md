@@ -37,31 +37,98 @@
 ***
 
 ###### v1 
-Isaac called Jacob, blessed him, and commanded him, "You shall not take a wife of the daughters of Canaan. 
+- #who <mark style="background: #E0CC4BA6;">Isaac</mark> called 
+	- #who<mark style="background: #B2A23AA6;">Jacob</mark>, 
+		- <mark style="background: #04CD3EA6;">blessed</mark> <mark style="background: #B2A23AA6;">him</mark>, 
+		- and <mark style="background: #04CD3EA6;">commanded</mark> <mark style="background: #B2A23AA6;">him</mark>, 
+			- "<mark style="background: #B2A23AA6;">You</mark> shall not take a wife 
+				- of the daughters 
+					- of <mark style="background: #4DA6EDA6;">Canaan</mark>. 
+###### v2
+- > 
+	- >
+		- Arise, 
+			- go to <mark style="background: #4DA6EDA6;">Paddan Aram</mark>, 
+			- to the <mark style="background: #4DA6EDA6;">house of Bethuel</mark> 
+				- your mother's father. 
+			- <mark style="background: #04CD3EA6;">Take a wife</mark> 
+				- from <mark style="background: #4DA6EDA6;">there</mark> 
+				- from the daughters 
+					- of Laban, 
+					- your mother's brother. 
+###### v3
+- >
+	- >
+		- May <mark style="background: #67A9B7A6;">God</mark> <mark style="background: #67A9B7A6;">Almighty</mark> bless <mark style="background: #B2A23AA6;">you</mark>, 
+		- and make <mark style="background: #B2A23AA6;">you</mark> <mark style="background: #94DEA9A6;">fruitful</mark>, 
+		- and <mark style="background: #94DEA9A6;">multiply</mark> <mark style="background: #B2A23AA6;">you</mark>, [^4]
+			- that you <mark style="background: #94DEA9A6;">may be a company of peoples</mark>, //[[Gate of Wisdom/Covenant/Jacobiac\|Jacobiac]] <mark style="background: #CD04BBA6;">Covenant//</mark>
+###### v4
+- >
+	- >
+		- and give <mark style="background: #B2A23AA6;">you</mark> the blessing 
+			- of [[Gate of Wisdom/Beings/Human Beings/Abraham\|Abraham]], 
+				- to <mark style="background: #B2A23AA6;">you</mark> 
+				- and to <mark style="background: #B2A23AA6;">your</mark> offspring 
+					- with <mark style="background: #B2A23AA6;">you</mark>, 
+			- that <mark style="background: #94DEA9A6;">you may inherit the land</mark> 
+				- where <mark style="background: #B2A23AA6;">you</mark> travel, 
+				- which <mark style="background: #67A9B7A6;">God</mark> gave to [[Gate of Wisdom/Beings/Human Beings/Abraham\|Abraham]]." 
 
-###### v2 
-Arise, go to Paddan Aram, to the house of Bethuel your mother's father. Take a wife from there from the daughters of Laban, your mother's brother. 
+###### v5
+- <mark style="background: #E0CC4BA6;">Isaac</mark> sent #where<mark style="background: #CD04BBA6;">//northeast//</mark>
+	- <mark style="background: #B2A23AA6;">Jacob</mark> away. 
+		- <mark style="background: #B2A23AA6;">He</mark> went to Paddan Aram 
+			- to Laban, 
+				- son of Bethuel the Syrian, 
+				- the brother of Rebekah, 
+					- <mark style="background: #B2A23AA6;">Jacob</mark>'s and Esau's mother. 
 
-###### v3 
-May God Almighty bless you, and make you fruitful, and multiply you, [^4]that you may be a company of peoples, 
+###### v6
+- Now <mark style="background: #A4A089A6;">Esau</mark> saw 
+	- that <mark style="background: #E0CC4BA6;">Isaac</mark> had 
+		- <mark style="background: #04CD3EA6;">blessed</mark> <mark style="background: #B2A23AA6;">Jacob</mark> 
+		- and <mark style="background: #04CD3EA6;">sent</mark> <mark style="background: #B2A23AA6;">him</mark> away 
+			- to <mark style="background: #4DA6EDA6;">Paddan Aram</mark>, 
+				- <mark style="background: #04CD3EA6;">to take</mark> <mark style="background: #B2A23AA6;">him</mark> a wife 
+					- from <mark style="background: #4DA6EDA6;">there</mark>, 
+		- and that as <mark style="background: #E0CC4BA6;">he</mark> <mark style="background: #94DEA9A6;">blessed</mark> <mark style="background: #B2A23AA6;">him</mark> 
+			- he gave <mark style="background: #B2A23AA6;">him</mark> a <mark style="background: #94DEA9A6;">command</mark>, saying, 
+				- "<mark style="background: #B2A23AA6;">You</mark> shall not take a wife 
+					- of the daughters 
+						- of Canaan;" 
 
-###### v4 
-and give you the blessing of Abraham, to you and to your offspring with you, that you may inherit the land where you travel, which God gave to Abraham." 
+###### v7
+- >
+	- and that <mark style="background: #B2A23AA6;">Jacob</mark> 
+		- <mark style="background: #04CD3EA6;">obeyed</mark> 
+			- his father 
+			- and his mother, 
+		- and was <mark style="background: #04CD3EA6;">gone</mark> 
+			- to Paddan Aram. 
+###### v8
+- <mark style="background: #A4A089A6;">Esau</mark> <mark style="background: #F309DDA6;">saw</mark> that 
+	- the daughters 
+		- of <mark style="background: #4DA6EDA6;">Canaan</mark> 
+		- didn't please <mark style="background: #E0CC4BA6;">Isaac</mark>, 
+			- his father. 
+###### v9
+- >
+	- >
+		- So <mark style="background: #A4A089A6;">Esau</mark> went 
+			- to [[Zunpublished/Ishmael\|Ishmael]], 
+				- and <mark style="background: #F309DDA6;">took</mark>, 
+					- in addition to the wives that he had, 
+					- Mahalath 
+						- the daughter of Ishmael, 
+							- Abraham's son, 
+						- the sister of Nebaioth, 
+				- to be his wife. 
 
-###### v5 
-Isaac sent Jacob away. He went to Paddan Aram to Laban, son of Bethuel the Syrian, the brother of Rebekah, Jacob's and Esau's mother. 
+>[!Note]+ My Thoughts and Observations
+> - Esau saw and took - Eden language
+> - company of peoples [[Gate of Discernment/01 Gen-32 Yada\|01 Gen-32 Yada]]
 
-###### v6 
-Now Esau saw that Isaac had blessed Jacob and sent him away to Paddan Aram, to take him a wife from there, and that as he blessed him he gave him a command, saying, "You shall not take a wife of the daughters of Canaan;" 
-
-###### v7 
-and that Jacob obeyed his father and his mother, and was gone to Paddan Aram. 
-
-###### v8 
-Esau saw that the daughters of Canaan didn't please Isaac, his father. 
-
-###### v9 
-So Esau went to Ishmael, and took, in addition to the wives that he had, Mahalath the daughter of Ishmael, Abraham's son, the sister of Nebaioth, to be his wife. 
 
 ###### v10 
 #who =={jacob-israel}Jacob== #what =={what}went out== 
@@ -93,7 +160,7 @@ So Esau went to Ishmael, and took, in addition to the wives that he had, Mahalat
 			- Behold, #who =={yhwh-yeshua}Yahweh== #what =={what}stood== #where =={where}above it== //stairway//
 				- and said, "=={yhwh-yeshua}I== =={yhwh-yeshua}am Yahweh==, 
 					- the [[Gate of Wisdom/Beings/Divine Council/God\|God]] of =={abraham-sarah}[[Gate of Wisdom/Beings/Human Beings/Abraham\|Abraham]]== 
-						- =={jacob-israel}your== [[Gate of Wisdom/Beings/Father\|Father]], 
+						- =={jacob-israel}your== [[Gate of Wisdom/Beings/Father\|Father]], <mark style="background: #CD04BBA6;">//inheritance-symbolic, Isaac is natural father of Jacob//</mark>
 					- and the God of =={isaac}[[Gate of Wisdom/Beings/Human Beings/Isaac\|Isaac]]==. 
 				- =={yhwh-yeshua}I== #what =={what}will== 
 					- #what =={what}give== #where =={where}the land you lie on==   =={inline-note}//[[Gate of Wisdom/Covenant/Jacobiac\|Jacobiac]] Covenant//== [^5]
@@ -113,7 +180,7 @@ So Esau went to Ishmael, and took, in addition to the wives that he had, Mahalat
 								- #where =={where}and to the east==, 
 								- #where =={where}and to the north==, 
 								- #where =={where}and to the south==. 
-						- #who =={jacob-israel}In you== and =={israelites}in your offspring==, #who =={who2}all the families== #where =={where}of the earth== #what =={covenant}will be blessed==  =={inline-note}//[[Gate of Wisdom/Covenant/Jacobiac\|Jacobiac]] Covenant//== [^1] [^5]. #GoodNews 
+						- #who =={jacob-israel}In you== and =={israelites}in your offspring==, #who =={who2}all the families== #where =={where}of the earth== #what =={covenant}will be blessed==  =={inline-note}//[[Gate of Wisdom/Covenant/Jacobiac\|Jacobiac]] Covenant//== [^1] [^5]. #GoodNews <mark style="background: #CD04BBA6;">//"new" covenant with Jacob// </mark>
 ###### v15 
 - >
 	- >
@@ -127,7 +194,7 @@ So Esau went to Ishmael, and took, in addition to the wives that he had, Mahalat
 						- For =={yhwh-yeshua}I== =={what}will not leave you==  =={inline-note}//[[Gate of Wisdom/Covenant/Jacobiac\|Jacobiac]] Covenant//==  [^5]
 							- #when =={when}until==  #who =={yhwh-yeshua}I== #what =={what}have done that which I have spoken of to you==."  
 >[!Note]+ Until ...
->Hebrew uses the perfect tense to treat a future event as a completed certainty. It frames the fulfillment as an inevitable reality rather than a conditional countdown. It is like stating a minimal outcome. It doesn't mean to imply God will eave them once this is accomplished.
+>- Hebrew uses the perfect tense to treat a future event as a completed certainty. It frames the fulfillment as an inevitable reality rather than a conditional countdown. It is like stating a minimal outcome. It doesn't mean to imply God will eave them once this is accomplished.
 
 >[!Note]+ Covenantal Promises
 >Yah fulfilled the promises made here. 
@@ -135,6 +202,12 @@ So Esau went to Ishmael, and took, in addition to the wives that he had, Mahalat
 >- They became a great nation of people. #11_1Kings #11_1kings/1Kings04
 >- They were a blessing to those around them. #48Gal #48Gal/Galatians03
 >- They were protected where ever they went. They were returned to the land. #01Gen/Genesis35 
+
+>[!Note]+ My Thoughts and Observations
+> - Fulfillment of the blessing from Isaac
+> - New covenant made with Jacob
+> - Sounds like: I will not leave nor forsake [[_The Scrolls/1. Torah (Law of Moses)/05 - Deuteronomy/Deut-31#v6\|Deut-31#v6]] and [[_The Scrolls/4. The Gospels and The Apostles/58 - Hebrews/Heb-13#v5\|Heb-13#v5]] #05Deut/Deuteronomy31 #58Heb/Hebrews13
+> - Reaching into heaven in heaven, only one other structure described the same way - [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-11#v4\|Gen-11#v4]] Tower of Babel. #01Gen/Genesis11 
 ###### v16 
 #who =={jacob-israel}Jacob== #what =={what}awakened out of his sleep==, 
 - and he said, "Surely =={yhwh-yeshua}Yahweh== #what =={what}is== #where =={where}in this place==, 
@@ -175,6 +248,11 @@ So Esau went to Ishmael, and took, in addition to the wives that he had, Mahalat
 		- #what =={dwelling-place}will be God's house==. 
 	- #what =={covenant}Of all that== =={yhwh-yeshua}you== //YHWH// =={covenant}will give me== 
 		- =={covenant}I will surely [^7]give a tenth to you==."== #Covenant #Offering 
+
+>[!Note]+ My Thoughts and Observations
+> - The earliest biblical example of pouring oil. It foreshadows a practice of anointing objects to dedicate them to God, seen later in the Bible (e.g., Exodus 30:25-29, where oil is used to consecrate tabernacle items). Pouring oil on the stone signifies setting it apart as [[Gate of Wisdom/H/Holy\|Holy]].
+> - Luz (almond or almond tree) renamed Bethel (House of God). This is the first record of a place being renamed.
+> - This is the first mention of giving a tenth to Yah. In Genesis 14:20: Abraham gives a tenth of everything to Melchizedek, king of Salem and priest of God Most High, after rescuing Lot and receiving a blessing. 
 
 # Repeated Words
 - bless/blessed/blessing: 5

@@ -35,8 +35,8 @@
 
 # Connections
 
-| file.inlinks                                                                |
-| --------------------------------------------------------------------------- |
-| <ul><li>[[Gate of Correction/01 Gen-31 Yada.md\\|01 Gen-31 Yada]]</li></ul> |
+| file.inlinks                                                                               |
+| ------------------------------------------------------------------------------------------ |
+| <ul><li>[[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-31.md\\|Gen-31]]</li></ul> |
 
 { .block-language-dataview}

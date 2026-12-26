@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/gate-of-correction/01-gen-35-yada/","tags":["TheScrolls","TorahLawofMoses","nothome","G","GateCorrection","#01Gen/Genesis35"],"dg-note-properties":{"tags":["TheScrolls","TorahLawofMoses","nothome","G","GateCorrection","#01Gen/Genesis35"]}}
 ---
 
-For east of reading [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-35\|Gen-35]]
+For east of reading [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-35\|Gen-35]] 
 # Setting
 ## Who:
 - Author: [[Gate of Wisdom/Beings/Human Beings/Moses\|Moses]]
@@ -104,7 +104,7 @@ For east of reading [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-35\|
 		- "Your name is Jacob. 
 		- Your name shall not be Jacob any more, 
 			- but your name 
-				- will be Israel." [[Gen 32#v28\|Gen 32#v28]]
+				- will be Israel." [[Gen 32#v28\|Gen 32#v28]] #01Gen/Genesis32
 		- He named him Israel. 
 - God said 
 	- to him, 

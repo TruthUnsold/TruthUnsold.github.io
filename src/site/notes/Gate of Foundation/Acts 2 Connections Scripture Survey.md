@@ -55,7 +55,7 @@
 	- Luke prefaces his list by stating there were devout men present "from every nation under heaven. In the minds of first-century readers, this phrase directly invoked the totality of the 70 nations from Genesis 10
 - [Genesis 11:1-10](https://www.biblegateway.com/passage/?search=Genesis%2011%3A1-10&version=OJB;WEB;NET) <mark style="background: #04CD3EA6;">//Human Language//</mark>
 	- saphah (שָׂפָה): lip, speech, language
-	- #01Gen/Genesis11:4 (connection: "make a name," compared with Acts 2:21 and #29Joel/Joel02:32, call on the Name)
+	- #01Gen/Genesis11:4 (connection: "make a name," compared with Acts 2:21 and #29Joel/Joel02:32, call on the Name) #44Acts/Acts02 
 - [Genesis 40:8](https://www.biblegateway.com/passage/?search=Genesis%2040%3A8&version=OJB;WEB;NET) (pitron (פִּתְרוֹן): interpretation; connection=Acts 2:17 and #29Joel/Joel02 :8; #461Cor/1Corinthians12 #461Cor/1Corinthians13 #461Cor/1Corinthians14<mark style="background: #67A9B7A6;">//Ruach Gift//</mark> **through** <mark style="background: #04CD3EA6;">//Human Language//</mark>
 	- _pitron_ meaning "the interpretation of a dream"
 	- #01Gen/Genesis40:8, "Do not interpretations (pitron) belong to God?" Joseph asserts only the Spirit of God can decode a divine message

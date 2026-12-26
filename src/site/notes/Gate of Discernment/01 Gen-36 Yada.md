@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/gate-of-discernment/01-gen-36-yada/","tags":["TheScrolls","TorahLawofMoses","nothome","GateDiscernment","01Gen/Genesis36"],"dg-note-properties":{"tags":["TheScrolls","TorahLawofMoses","nothome","GateDiscernment","01Gen/Genesis36"]}}
 ---
 
-For ease of reading [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-36\|Gen-36]]
+For ease of reading [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-36\|Gen-36]] 
 # Setting
 
 ## Who:
@@ -212,6 +212,6 @@ chief Magdiel, and chief Iram. These are the chiefs of Edom, according to their 
 
 [^2]: [[Gate of Wisdom/Dwelling Places/Realm of Humans/Mountain\|Mountain]] hill country of seir
 
-[^3]: [[Zunpublished/Covenant\|Covenant]] Esau’s separation signifies fulfillment of the word to Rebekah (Gen. 25:23).
+[^3]: [[Zunpublished/Covenant\|Covenant]] Esau’s separation signifies fulfillment of the word to Rebekah (Gen. 25:23). #01Gen/Genesis25
 
 [^4]: [[Separation from YHWH\|Separation from YHWH]] Esau departed from Jacob and dwelt in another land.

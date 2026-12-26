@@ -40,7 +40,7 @@
 			- Behold, #who =={yhwh-yeshua}Yahweh== #what =={what}stood== #where =={where}above it== //stairway//
 				- and said, "=={yhwh-yeshua}I== =={yhwh-yeshua}am Yahweh==, 
 					- the [[Gate of Wisdom/Beings/Divine Council/God\|God]] of =={abraham-sarah}[[Gate of Wisdom/Beings/Human Beings/Abraham\|Abraham]]== 
-						- =={jacob-israel}your== [[Gate of Wisdom/Beings/Father\|Father]], 
+						- =={jacob-israel}your== [[Gate of Wisdom/Beings/Father\|Father]], <mark style="background: #CD04BBA6;">//inheritance-symbolic, Isaac is natural father of Jacob//</mark>
 					- and the God of =={isaac}[[Gate of Wisdom/Beings/Human Beings/Isaac\|Isaac]]==. 
 				- =={yhwh-yeshua}I== #what =={what}will== 
 					- #what =={what}give== #where =={where}the land you lie on==   =={inline-note}//[[Gate of Wisdom/Covenant/Jacobiac\|Jacobiac]] Covenant//== [^5]
@@ -68,7 +68,7 @@
 								- #where =={where}and to the east==, 
 								- #where =={where}and to the north==, 
 								- #where =={where}and to the south==. 
-						- #who =={jacob-israel}In you== and =={israelites}in your offspring==, #who =={who2}all the families== #where =={where}of the earth== #what =={covenant}will be blessed==  =={inline-note}//[[Gate of Wisdom/Covenant/Jacobiac\|Jacobiac]] Covenant//== [^1] [^5]. #GoodNews 
+						- #who =={jacob-israel}In you== and =={israelites}in your offspring==, #who =={who2}all the families== #where =={where}of the earth== #what =={covenant}will be blessed==  =={inline-note}//[[Gate of Wisdom/Covenant/Jacobiac\|Jacobiac]] Covenant//== [^1] [^5]. #GoodNews <mark style="background: #CD04BBA6;">//"new" covenant with Jacob// </mark>
 
 </div></div>
 
@@ -91,7 +91,7 @@
 						- For =={yhwh-yeshua}I== =={what}will not leave you==  =={inline-note}//[[Gate of Wisdom/Covenant/Jacobiac\|Jacobiac]] Covenant//==  [^5]
 							- #when =={when}until==  #who =={yhwh-yeshua}I== #what =={what}have done that which I have spoken of to you==."  
 >[!Note]+ Until ...
->Hebrew uses the perfect tense to treat a future event as a completed certainty. It frames the fulfillment as an inevitable reality rather than a conditional countdown. It is like stating a minimal outcome. It doesn't mean to imply God will eave them once this is accomplished.
+>- Hebrew uses the perfect tense to treat a future event as a completed certainty. It frames the fulfillment as an inevitable reality rather than a conditional countdown. It is like stating a minimal outcome. It doesn't mean to imply God will eave them once this is accomplished.
 
 >[!Note]+ Covenantal Promises
 >Yah fulfilled the promises made here. 
@@ -99,6 +99,12 @@
 >- They became a great nation of people. #11_1Kings #11_1kings/1Kings04
 >- They were a blessing to those around them. #48Gal #48Gal/Galatians03
 >- They were protected where ever they went. They were returned to the land. #01Gen/Genesis35 
+
+>[!Note]+ My Thoughts and Observations
+> - Fulfillment of the blessing from Isaac
+> - New covenant made with Jacob
+> - Sounds like: I will not leave nor forsake [[_The Scrolls/1. Torah (Law of Moses)/05 - Deuteronomy/Deut-31#v6\|Deut-31#v6]] and [[_The Scrolls/4. The Gospels and The Apostles/58 - Hebrews/Heb-13#v5\|Heb-13#v5]] #05Deut/Deuteronomy31 #58Heb/Hebrews13
+> - Reaching into heaven in heaven, only one other structure described the same way - [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-11#v4\|Gen-11#v4]] Tower of Babel. #01Gen/Genesis11 
 
 </div></div>
 
