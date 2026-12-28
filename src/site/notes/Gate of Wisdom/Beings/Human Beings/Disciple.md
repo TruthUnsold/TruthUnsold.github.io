@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/gate-of-wisdom/beings/human-beings/disciple/","tags":["#GateWisdom","D","nothome","HumanBeing"],"dg-note-properties":{"tags":["#GateWisdom","D","nothome","HumanBeing"],"Published":null}}
+{"dg-publish":true,"permalink":"/gate-of-wisdom/beings/human-beings/disciple/","tags":["#GateWisdom","D","nothome","HumanBeing"],"dg-note-properties":{"tags":["#GateWisdom","D","nothome","HumanBeing"],"Published":null,"aliases":["disciple","disciples","Disciples"]}}
 ---
 
 DISCIPLE - NOUN

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/gate-of-wisdom/beings/human-beings/israelites/","tags":["#GateWisdom","HumanBeing","I"],"dg-note-properties":{"tags":["#GateWisdom","HumanBeing","I"]}}
+{"dg-publish":true,"permalink":"/gate-of-wisdom/beings/human-beings/israelites/","tags":["#GateWisdom","HumanBeing","I"],"dg-note-properties":{"tags":["#GateWisdom","HumanBeing","I"],"aliases":["children of Israel","Children of Israel","sons of Jacob","sons of Israel"]}}
 ---
 
 # Define

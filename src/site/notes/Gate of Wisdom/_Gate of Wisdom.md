@@ -45,6 +45,7 @@ These cut through the illusion, denial, and confusion entirely. They reveal real
 | [[Gate of Wisdom/Beings/Heavenly Beings/Angel of the Lord\|Angel of the Lord]]                                 |
 | [[Gate of Wisdom/Beings/Heavenly Beings/Angel of Yahweh\|Angel of Yahweh]]                                     |
 | [[Gate of Wisdom/Beings/Antichrist\|Antichrist]]                                                               |
+| [[Gate of Wisdom/Sources/Antiquities of the Jews\|Antiquities of the Jews]]                                    |
 | [[Gate of Wisdom/A/Anxious\|Anxious]]                                                                          |
 | [[Gate of Wisdom/Beings/Human Beings/apostle\|apostle]]                                                        |
 | [[Gate of Wisdom/Appointed Time/Appointed Time\|Appointed Time]]                                               |
@@ -306,6 +307,8 @@ These cut through the illusion, denial, and confusion entirely. They reveal real
 | [[Gate of Wisdom/Offering/Sin Offering\|Sin Offering]]                                                         |
 | [[Gate of Wisdom/Beings/Human Beings/slanderer\|slanderer]]                                                    |
 | [[Gate of Wisdom/Beings/Human Beings/Sojourner\|Sojourner]]                                                    |
+| [[Gate of Wisdom/S/son\|son]]                                                                                  |
+| [[son\|son]]                                                                                                   |
 | [[Gate of Wisdom/Beings/Heavenly Beings/Son of Man\|Son of Man]]                                               |
 | [[Gate of Wisdom/Beings/Heavenly Beings/Sons of God\|Sons of God]]                                             |
 | [[Gate of Wisdom/S/Soul\|Soul]]                                                                                |
@@ -334,7 +337,7 @@ These cut through the illusion, denial, and confusion entirely. They reveal real
 | [[Gate of Wisdom/T/Thanksgiving\|Thanksgiving]]                                                                |
 | [[Gate of Wisdom/D/The Dragons Prophecy\|The Dragons Prophecy]]                                                |
 | [[Gate of Wisdom/Beings/The Lamb\|The Lamb]]                                                                   |
-| [[Gate of Wisdom/Sources/Heiser, Michael S/The Unseen Realm\|The Unseen Realm]]                                |
+| [[Gate of Wisdom/Sources/The Unseen Realm\|The Unseen Realm]]                                                  |
 | [[Gate of Wisdom/Beings/Human Beings/The Way\|The Way]]                                                        |
 | [[Gate of Wisdom/Appointed Time/The Week of Passover\|The Week of Passover]]                                   |
 | [[Gate of Wisdom/Dwelling Places/Tabernacle/Most Set Apart Place/The Witness\|The Witness]]                    |

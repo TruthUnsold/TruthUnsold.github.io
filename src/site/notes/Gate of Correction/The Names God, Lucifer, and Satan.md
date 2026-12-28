@@ -35,7 +35,7 @@ In Psalm 68:4 (Psalm 68:5 in some translations) we see a reference to a shortene
 
 ## Lucifer
 
-[[Gate of Wisdom/Beings/Heavenly Beings/Lucifer\|Lucifer]] is another instance where we see an untranslated word. It is ***הֵילֵל*** *(Helel)* in Hebrew but the Latin equivalent is Lucifer. When it is translated, we often see “[[Gate of Wisdom/Beings/Heavenly Beings/Morning Star\|Morning Star]]” or “[[Gate of Wisdom/Beings/Shining One\|Shining One]].” ([[Gate of Wisdom/Sources/Heiser, Michael S/The Unseen Realm\|The Unseen Realm]]) In Isaiah 14:12, some translations will use morning star or shining one, and some opt for Lucifer – with a capital L, as if it is a name. It is not the name of a being.
+[[Gate of Wisdom/Beings/Heavenly Beings/Lucifer\|Lucifer]] is another instance where we see an untranslated word. It is ***הֵילֵל*** *(Helel)* in Hebrew but the Latin equivalent is Lucifer. When it is translated, we often see “[[Gate of Wisdom/Beings/Heavenly Beings/Morning Star\|Morning Star]]” or “[[Gate of Wisdom/Beings/Shining One\|Shining One]].” ([[Gate of Wisdom/Sources/The Unseen Realm\|The Unseen Realm]]) In Isaiah 14:12, some translations will use morning star or shining one, and some opt for Lucifer – with a capital L, as if it is a name. It is not the name of a being.
 
 This word used here in Isaiah is referring to a specific type or phase of a star – it is the morning star. The bright morning star is often referred to as Venus. In Revelation 22:16, Jesus refers to himself as the bright morning star.
 
@@ -112,4 +112,4 @@ Isaiah 45 was fulfilled historically however, there can be found symbolic foresh
 - [[Gate of Correction/Matthew 6 vs09-15 The Lord’s Prayer\|Matthew 6 vs09-15 The Lord’s Prayer]]
 - [[Gate of Correction/Matthew 28 v19-20 Baptizing in the Name\|Matthew 28 v19-20 Baptizing in the Name]]
 - [[Gate of Wisdom/D/The Dragons Prophecy\|The Dragons Prophecy]]
-- [[Gate of Wisdom/Sources/Heiser, Michael S/The Unseen Realm\|The Unseen Realm]]
+- [[Gate of Wisdom/Sources/The Unseen Realm\|The Unseen Realm]]

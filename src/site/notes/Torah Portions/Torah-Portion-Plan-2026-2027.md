@@ -142,8 +142,8 @@ Full readings: Torah Genesis 47:28–50:26 | Haftarah 1 Kings 2:1–12 | Gospel 
 *Shabbat: Jan 2*
 Full readings: Torah Exodus 1:1–6:1 | Haftarah Isaiah 27:6–28:13; 29:22–23 | Gospel Luke 6:1–16
 
-- [ ] **Day 1 · Sun Dec 27** — Torah: Exodus 1:1–17 — [[_The Scrolls/1. Torah (Law of Moses)/02 - Exodus/Exod-01#v1\|Exod-01#v1]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Exodus+1:1-17&version=WEB;NET;OJB)
-- [ ] **Day 2 · Mon Dec 28** — Torah: Exodus 1:18–2:10 — [[_The Scrolls/1. Torah (Law of Moses)/02 - Exodus/Exod-01#v18\|Exod-01#v18]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Exodus+1:18-2:10&version=WEB;NET;OJB)
+- [x] **Day 1 · Sun Dec 27** — Torah: Exodus 1:1–17 — [[_The Scrolls/1. Torah (Law of Moses)/02 - Exodus/Exod-01#v1\|Exod-01#v1]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Exodus+1:1-17&version=WEB;NET;OJB)
+- [x] **Day 2 · Mon Dec 28** — Torah: Exodus 1:18–2:10 — [[_The Scrolls/1. Torah (Law of Moses)/02 - Exodus/Exod-01#v18\|Exod-01#v18]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Exodus+1:18-2:10&version=WEB;NET;OJB)
 - [ ] **Day 3 · Tue Dec 29** — Torah: Exodus 2:11–25 — [[_The Scrolls/1. Torah (Law of Moses)/02 - Exodus/Exod-02#v11\|Exod-02#v11]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Exodus+2:11-25&version=WEB;NET;OJB)
 - [ ] **Day 4 · Wed Dec 30** — Torah: Exodus 3:1–15 — [[_The Scrolls/1. Torah (Law of Moses)/02 - Exodus/Exod-03#v1\|Exod-03#v1]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Exodus+3:1-15&version=WEB;NET;OJB)
 - [ ] **Day 5 · Thu Dec 31** — Torah: Exodus 3:16–4:17 — [[_The Scrolls/1. Torah (Law of Moses)/02 - Exodus/Exod-03#v16\|Exod-03#v16]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Exodus+3:16-4:17&version=WEB;NET;OJB)

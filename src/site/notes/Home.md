@@ -31,6 +31,10 @@ Buy the truth, and don’t sell it.
 
 | Latest Drops                                                                                                                                                                                                                           |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [[Gate of Wisdom/Sources/Antiquities of the Jews\|Antiquities of the Jews]]                                                                                                                                                         |
+| [[Gate of Wisdom/Beings/Heavenly Beings/Son of Man\|Son of Man]]                                                                                                                                                                    |
+| [[Gate of Wisdom/S/son\|son]]                                                                                                                                                                                                       |
+| [[son\|son]]                                                                                                                                                                                                                        |
 | [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-31\|Gen-31]]                                                                                                                                                                |
 | [[Gate of Wisdom/H/Here I am\|Here I am]]                                                                                                                                                                                           |
 | [[Gate of Foundation/The Seventh Day Rest/The Seventh Day Rest Old Testament Survey Findings\|The Seventh Day Rest Old Testament Survey Findings]]                                                                                  |

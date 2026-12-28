@@ -96,6 +96,7 @@
 | =={inline-note}inline-note==                           | CD04BB |
 |                                                        |        |
 |                                                        |        |
+|                                                        |        |
 
 >[!Note]+ My Thoughts and Observations
 > - with the thoughts here
