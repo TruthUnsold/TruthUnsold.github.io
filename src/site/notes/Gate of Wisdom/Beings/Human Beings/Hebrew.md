@@ -46,9 +46,9 @@ Regarding the title 'Abram the Hebrew', there are several theories:
 
 # Connections
 
-| file.inlinks                                                                                                                                                                                                                                                                                                    |
-| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| <ul><li>[[Torah Portions/2026.01.03 Shabbat Reading.md\\|2026.01.03 Shabbat Reading]]</li><li>[[Gate of Wisdom/Beings/Human Beings/Judah.md\\|Judah]]</li><li>[[Gate of Wisdom/Beings/Human Beings/Jew.md\\|Jew]]</li><li>[[Gate of Wisdom/Beings/Human Beings/House of Israel.md\\|House of Israel]]</li></ul> |
+| file.inlinks                                                                                                                                                                                                                                                                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <ul><li>[[Torah Portions/2026.01.03 Shabbat Reading.md\\|2026.01.03 Shabbat Reading]]</li><li>[[Gate of Wisdom/Beings/Human Beings/Judah.md\\|Judah]]</li><li>[[Gate of Wisdom/Beings/Human Beings/Jew.md\\|Jew]]</li><li>[[Gate of Wisdom/Beings/Human Beings/House of Israel.md\\|House of Israel]]</li><li>[[_The Scrolls/1. Torah (Law of Moses)/02 - Exodus/Exod-02.md\\|Exod-02]]</li></ul> |
 
 { .block-language-dataview}
 

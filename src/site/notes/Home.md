@@ -31,6 +31,8 @@ Buy the truth, and don’t sell it.
 
 | Latest Drops                                                                                                                                                                                                                           |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [[_The Scrolls/1. Torah (Law of Moses)/02 - Exodus/Exod-02\|Exod-02]]                                                                                                                                                               |
+| [[_The Scrolls/1. Torah (Law of Moses)/02 - Exodus/Exod-01\|Exod-01]]                                                                                                                                                               |
 | [[Gate of Wisdom/Sources/Antiquities of the Jews\|Antiquities of the Jews]]                                                                                                                                                         |
 | [[Gate of Wisdom/Beings/Heavenly Beings/Son of Man\|Son of Man]]                                                                                                                                                                    |
 | [[Gate of Wisdom/S/son\|son]]                                                                                                                                                                                                       |

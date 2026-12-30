@@ -11,7 +11,7 @@ J onathan Cahn 2024
 - 
 | file.inlinks                                                                                                                                                         |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| <ul><li>[[Gate of Correction/The Names God, Lucifer, and Satan.md\\|The Names God, Lucifer, and Satan]]</li><li>[[Gate of Wisdom/Beings/Satan.md\\|Satan]]</li></ul> |
+| <ul><li>[[Gate of Wisdom/Beings/Satan.md\\|Satan]]</li><li>[[Gate of Correction/The Names God, Lucifer, and Satan.md\\|The Names God, Lucifer, and Satan]]</li></ul> |
 
 { .block-language-dataview}
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/gate-of-wisdom/beings/human-beings/foreigner/","tags":["F","#GateWisdom","Being","HumanBeing"],"dg-note-properties":{"tags":["F","#GateWisdom","Being","HumanBeing"],"Published":null}}
+{"dg-publish":true,"permalink":"/gate-of-wisdom/beings/human-beings/foreigner/","tags":["F","#GateWisdom","Being","HumanBeing"],"dg-note-properties":{"tags":["F","#GateWisdom","Being","HumanBeing"],"Published":null,"aliases":["nokhri","nekar","allotrios"]}}
 ---
 
 # Define

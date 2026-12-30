@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/gate-of-wisdom/beings/human-beings/stranger/","tags":["#GateWisdom","S","Being","HumanBeing"],"dg-note-properties":{"tags":["#GateWisdom","S","Being","HumanBeing"],"Bible-References":null}}
+{"dg-publish":true,"permalink":"/gate-of-wisdom/beings/human-beings/stranger/","tags":["#GateWisdom","S","Being","HumanBeing"],"dg-note-properties":{"tags":["#GateWisdom","S","Being","HumanBeing"],"Bible-References":null,"aliases":["ger","stranger"]}}
 ---
 
 # Define
