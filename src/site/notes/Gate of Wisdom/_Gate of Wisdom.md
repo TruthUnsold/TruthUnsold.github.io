@@ -307,7 +307,7 @@ These cut through the illusion, denial, and confusion entirely. They reveal real
 | [[Gate of Wisdom/Offering/Sin Offering\|Sin Offering]]                                                         |
 | [[Gate of Wisdom/Beings/Human Beings/slanderer\|slanderer]]                                                    |
 | [[Gate of Wisdom/Beings/Human Beings/Sojourner\|Sojourner]]                                                    |
-| [[Gate of Wisdom/S/son\|son]]                                                                                  |
+| [[Gate of Wisdom/Beings/son\|son]]                                                                             |
 | [[son\|son]]                                                                                                   |
 | [[Gate of Wisdom/Beings/Heavenly Beings/Son of Man\|Son of Man]]                                               |
 | [[Gate of Wisdom/Beings/Heavenly Beings/Sons of God\|Sons of God]]                                             |

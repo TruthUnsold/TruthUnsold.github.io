@@ -95,7 +95,7 @@
 - [[Gate of Correction/Sins Requiring Death - No Offering\|Sins Requiring Death - No Offering]]
 - [[Gate of Wisdom/Beings/Human Beings/slanderer\|slanderer]]
 - [[Gate of Wisdom/Beings/Human Beings/Sojourner\|Sojourner]]
-- [[Gate of Wisdom/S/son\|son]]
+- [[Gate of Wisdom/Beings/son\|son]]
 - [[Gate of Wisdom/Beings/Heavenly Beings/Son of Man\|Son of Man]]
 - [[Gate of Wisdom/Beings/Heavenly Beings/Sons of God\|Sons of God]]
 - [[Gate of Wisdom/S/Soul\|Soul]]

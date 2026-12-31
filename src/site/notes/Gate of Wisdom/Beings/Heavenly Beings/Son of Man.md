@@ -20,7 +20,7 @@
 - ish (אִישׁ) — man, husband
 - geber (גֶּבֶר) — strong man
 - bene ha-adam (בְּנֵי הָאָדָם) — "sons of men," the plural
-- ben (בֵּן) — [[Gate of Wisdom/S/son\|son]]
+- ben (בֵּן) — [[Gate of Wisdom/Beings/son\|son]]
 - anthrōpos (ἄνθρωπος) — human
 - anēr (ἀνήρ) — man, male
 - huios (υἱός) — son

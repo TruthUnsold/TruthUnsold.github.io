@@ -97,6 +97,7 @@
 |                                                        |        |
 |                                                        |        |
 |                                                        |        |
+|                                                        |        |
 
 >[!Note]+ My Thoughts and Observations
 > - with the thoughts here
